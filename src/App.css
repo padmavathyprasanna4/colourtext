@@ -1,0 +1,15 @@
+/* Color.css */
+
+.color-box {
+  padding: 20px;
+  margin: 20px auto;
+  width: fit-content;
+  border-radius: 10px;
+  background: #f7f7f7;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+}
+
+.color-text {
+  font-size: 24px;
+  font-weight: bold;
+}
